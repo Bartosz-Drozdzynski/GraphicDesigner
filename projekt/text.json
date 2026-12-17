@@ -1,0 +1,130 @@
+{
+  "questions": {
+    "do-you-love-art": {
+      "text": "DO YOU LOVE ART?",
+      "transition_yes": "Great. You passed the first test. You are obviously smart and don't want to be like all those other losers that we told to take a hike.",
+      "transition_no": "Seriously? Then why did you stop at this table then? I think there is a shiny object floating up in the sky outside. Go stare at it and let me know if it moves."
+    },
+    "can-you-draw": {
+      "text": "CAN YOU DRAW?",
+      "transition_yes": "Perfect. Drawing skills are mucho importante to being a successful graphic designer.",
+      "transition_no": "Well, okay. You don't need to know how to draw if you have mad design skills."
+    },
+    "are-you-good-at-size-and-spatial-balance": {
+      "text": "ARE YOU GOOD AT SIZE AND SPATIAL BALANCE BETWEEN OBJECTS ON A PAGE?",
+      "transition_yes": "Nice. A sense of balance between objects is a great skill to have.",
+      "transition_no": "Maybe a career in fine arts is more suited for you. Move to Austin and learn how to grow some sweet dreadlocks."
+    },
+    "do-you-have-a-solid-understanding-of-color-theory": {
+      "text": "DO YOU HAVE A SOLID UNDERSTANDING OF COLOR THEORY?",
+      "transition_yes": "Now we're talkin.",
+      "transition_no": "You're either color blind or weren't paying attention in grade school art. Either way, you should understand it to be in this field."
+    },
+    "do-you-have-a-desire-to-continue-to-grow-and-learn": {
+      "text": "DO YOU HAVE A DESIRE TO CONTINUE TO GROW AND LEARN?",
+      "transition_yes": "Did I mention it would be nice if you could draw, but passion for design is good.",
+      "transition_no": "This might be a good point to head to the cafeteria and get yourself a ho ho."
+    },
+    "are-you-passionate-about-art-and-graphic-design": {
+      "text": "ARE YOU PASSIONATE ABOUT ART AND GRAPHIC DESIGN?",
+      "transition_yes": "Okay, this is starting to feel like it is not a great career path for you.",
+      "transition_no": "This is not the career for you. But I know some hip cats in the fine arts growing dreads."
+    },
+    "can-you-visually-translate-a-concept-or-idea": {
+      "text": "CAN YOU VISUALLY TRANSLATE A CONCEPT OR IDEA?",
+      "transition_yes": "Rock star so far.",
+      "transition_no": "Ugh... You really need to be able to translate information into a visual form."
+    },
+    "are-you-creative": {
+      "text": "ARE YOU CREATIVE?",
+      "transition_yes": "Sometimes just having great ideas can get you places.",
+      "transition_no": "You should just go to the cafeteria."
+    },
+    "are-you-good-with-people-1": {
+      "text": "ARE YOU GOOD WITH PEOPLE?",
+      "transition_yes": "Splendid.",
+      "transition_no": "I hear there is a sale on Hostess products in the cafeteria."
+    },
+    "are-you-good-at-taking-direction-from-others": {
+      "text": "ARE YOU GOOD AT TAKING DIRECTION FROM OTHERS?",
+      "transition_yes": "Nice save.",
+      "transition_no": "I might say you should go to the cafeteria and grab yourself a nice treat, but you wouldn't listen anyway."
+    },
+    "can-you-take-criticism": {
+      "text": "CAN YOU TAKE CRITICISM?",
+      "transition_yes": "Good. Not everyone is going to love your every idea.",
+      "transition_no": "Uh oh this could be trouble."
+    },
+    "do-you-manage-your-time-well": {
+      "text": "DO YOU MANAGE YOUR TIME WELL?",
+      "transition_yes": "Sweet. You might have 5 to 10 things going on at all the same time.",
+      "transition_no": "Uh... Oh... Not good."
+    },
+    "are-you-able-to-be-honest-with-yourself": {
+      "text": "ARE YOU ABLE TO BE HONEST WITH YOURSELF?",
+      "transition_yes": "Get over your bad self and move on.",
+      "transition_no": "You need to see a shrink."
+    },
+    "can-you-focus-on-a-task-with-an-eyetowards-completion": {
+      "text": "CAN YOU FOCUS ON A TASK WITH AN EYETOWARDS COMPLETION?",
+      "transition_yes": "At least you can get something done, even if it is one thing at a time.",
+      "transition_no": "Wow. You lost it there at the end. And the finish line was so close!"
+    },
+    "do-you-love-a-challenge": {
+      "text": "DO YOU LOVE A CHALLENGE?",
+      "transition_yes": "Perfect. Sometimes the simplest looking projects can be the most difficult.",
+      "transition_no": "Well, you can get by by taking the easy route, but you might be frustrated."
+    },
+    "are-you-persistent": {
+      "text": "ARE YOU PERSISTENT?",
+      "transition_yes": "Well then be.",
+      "transition_no": "This is not a career for you."
+    },
+    "are-you-good-with-people-2": {
+      "text": "ARE YOU GOOD WITH PEOPLE?",
+      "transition_yes": "Interpersonal skills are so important in a communications field like this.",
+      "transition_no": "You might want to figure a how to get out of your shell."
+    },
+    "do-you-even-like-people": {
+      "text": "DO YOU EVEN LIKE PEOPLE?",
+      "transition_yes": "Interpersonal skills are so important in a communications field like this.",
+      "transition_no": "You might have issues. Are you hungry for a cakey treat?"
+    },
+    "do-you-notice-graphic-design-in-everyday-life": {
+      "text": "DO YOU NOTICE GRAPHIC DESIGN IN EVERYDAY LIFE?",
+      "transition_yes": "Okay. You are just a freak of nature.",
+      "transition_no": "Don't worry... You will once you get going in this career!"
+    },
+
+    "leaf-you-might-be-cut-out-to-be-a-creative-manager": {
+      "text": "You might be cut out to be a creative manager in a studio or agency, but sorry, graphic design is not your thing."
+    },
+    "leaf-this-is-not-the-career-for-you": {
+      "text": "This is not the career for you. But I know some hip cats in the fine arts growing dreads."
+    },
+    "leaf-you-should-just-go-to-the-cafeteria": {
+      "text": "You should just go to the cafeteria and grab a twinkie with that bozo who has no desire to learn anything new."
+    },
+    "leaf-this-might-be-a-good-point-to-head-to-the-cafeteria": {
+      "text": "This might be a good point to head to the cafeteria and get yourself a ho ho."
+    },
+    "leaf-i-might-say-go-to-the-cafeteria": {
+      "text": "I might say you should go to the cafeteria and grab yourself a nice treat, but you wouldn't listen anyway."
+    },
+    "leaf-you-need-to-see-a-shrink": {
+      "text": "You need to see a shrink."
+    },
+    "leaf-this-is-not-a-career-for-you": {
+      "text": "This is not a career for you."
+    },
+    "leaf-you-might-have-issues": {
+      "text": "You might have issues. Are you hungry for a cakey treat?"
+    },
+    "leaf-then-you-too-can-be-a-graphic-designer": {
+      "text": "THEN YOU TOO CAN BE A GRAPHIC DESIGNER!"
+    },
+    "leaf-shiny-object": {
+      "text": "Seriously? Then why did you stop at this table then? I think there is a shiny object floating up in the sky outside. Go stare at it and let me know if it moves."
+    }
+  }
+}
