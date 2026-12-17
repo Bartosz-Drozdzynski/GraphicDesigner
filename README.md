@@ -1,1 +1,2 @@
 # GraphicDesigner
+Requirements: clipspy==1.0.4
